@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">NetRecon</string>
+    <string name="tab_radar">RADAR</string>
+    <string name="tab_terminal">TERMINAL</string>
+    <string name="tab_network">RÉSEAU</string>
+    <string name="action_scan_start">LANCER LE SCAN</string>
+    <string name="action_scan_stop">ARRÊTER</string>
+    <string name="action_decode_ssid">DÉCODER SSID</string>
+    <string name="action_copy_ip">COPIER IP</string>
+    <string name="action_scan_ports">SCANNER PORTS</string>
+    <string name="action_ping_start">PING CONTINU</string>
+    <string name="action_ping_stop">STOP PING</string>
+    <string name="action_rename_node">ALIAS LOCAL</string>
+    <string name="action_clear_logs">VIDER CONSOLE</string>
+    <string name="action_copy_logs">COPIER LOGS</string>
+    <string name="status_scanning">ANALYSE DU SOUS-RÉSEAU…</string>
+    <string name="status_idle">SYSTÈME PRÊT // EN VEILLE</string>
+    <string name="status_offline">AUCUN RÉSEAU WI-FI ACTIF</string>
+    <string name="empty_devices_title">AUCUN HÔTE DÉTECTÉ</string>
+    <string name="empty_devices_hint">Connectez-vous à un réseau Wi-Fi local et appuyez sur LANCER LE SCAN pour cartographier les nœuds actifs.</string>
+    <string name="ssid_hidden_hint">SSID masqué par Android — autorisez la localisation pour afficher le nom du Wi-Fi.</string>
+    <string name="legal_notice">Outil d’analyse et de diagnostic pour votre propre réseau local. N’effectuez des scans que sur des réseaux autorisés.</string>
+</resources>

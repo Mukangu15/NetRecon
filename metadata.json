@@ -1,0 +1,6 @@
+{
+  "name": "NetRecon",
+  "description": "Analyseur réseau Wi-Fi local de style terminal cyber permettant de découvrir les appareils connectés, leurs noms, adresses IP et ports ouverts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
